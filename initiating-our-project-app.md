@@ -2,7 +2,7 @@ We started by designing our splash screen, it contains our logo which represents
 
 _*note that in order to import pictures they have to be in the same project file*_
 
-![first interface](https://i.postimg.cc/fbCvCNHB/D55-FDEF8-6939-4373-96-D6-393-B104-EBDB3.jpg)
+![first interface](https://i.postimg.cc/fTy10HRG/BE58-C380-8751-4-FC7-AE02-E56-DE20-FF52-F.jpg)
 
 Then, we designed our first interactive interface where the user can choose between creating an account or logging in.
 
