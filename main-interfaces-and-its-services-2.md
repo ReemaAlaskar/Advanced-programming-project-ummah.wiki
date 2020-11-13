@@ -16,4 +16,4 @@ when the user clicks on "my appointments", our app will retrieve booked appointm
 
 ![](https://postimg.cc/5XKyshNW)
 
-![](https://postimg.cc/rDs5jX25)
+![](https://i.postimg.cc/fRj5wDHq/C9-EDAA34-283-E-4060-895-F-7-BE32-FF43-A3-A.jpg)
