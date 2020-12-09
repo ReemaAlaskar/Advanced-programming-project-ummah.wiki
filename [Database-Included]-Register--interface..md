@@ -16,6 +16,6 @@ Also you can’t leave any field empty, a warning message will appear to remind 
 
 ![](https://i.ibb.co/XLzgGwL/capture-20201209162009768.png)
 
-![](https://ibb.co/vP42tg6 )
-![](https://ibb.co/vJcFMRW)
+![](https://i.ibb.co/DCf3qsH/capture-20201209163102930.png)
 
+![](https://i.ibb.co/5510Jw3/capture-20201209163115648.png)
