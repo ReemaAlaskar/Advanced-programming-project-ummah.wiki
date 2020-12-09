@@ -14,6 +14,7 @@ The email should be valid (contains “@“ and “.”), otherwise a warning me
 If the password you entered in the Confirm Password field mismatch a warning will appear 
 
 ![](https://i.ibb.co/vCNpDfV/capture-20201209163740843.png)
+
 Also you can’t leave any field empty, a warning message will appear to remind the user to fill all fields.
 
 ![](https://i.ibb.co/DCf3qsH/capture-20201209163102930.png)
