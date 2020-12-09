@@ -3,4 +3,7 @@ The shown interface appears with a template of an ID card with her/his informati
 
 ![](https://i.ibb.co/MS8kmDB/capture-20201209162226535.png)
 
+The user can later find his generated card from “my card” in the main interface.
+
+
 ![](https://i.ibb.co/1mtDx3r/capture-20201209162334698.png)
